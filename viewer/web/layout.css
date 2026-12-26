@@ -73,11 +73,13 @@
 
 .embedded-demo #viewerUI>nav[aria-label="Guided exploration"]{display:none!important}
 
-/* Site look: one typeface, black rules, square corners. Overrides the inline styles set by the scripts. */
-@font-face{font-family:Mattone;src:url(../../docs/site/fonts/Mattone-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
+/* Site look: Mattone titles, Apfel Grotezk text, black rules, square corners. Overrides the inline styles set by the scripts. */
+@font-face{font-family:"Apfel Grotezk";src:url(../../docs/site/fonts/ApfelGrotezk-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Apfel Grotezk";src:url(../../docs/site/fonts/ApfelGrotezk-Fett.woff2) format("woff2");font-weight:700;font-display:swap}
 @font-face{font-family:Mattone;src:url(../../docs/site/fonts/Mattone-Bold.woff2) format("woff2");font-weight:700;font-display:swap}
 @font-face{font-family:Mattone;src:url(../../docs/site/fonts/Mattone-Black.woff2) format("woff2");font-weight:900;font-display:swap}
-body,body *{font-family:Mattone,Verdana,sans-serif!important}
+body,body *{font-family:"Apfel Grotezk",Arial,sans-serif!important}
+body #viewerHeader #title,body #viewerDetails #info h2{font-family:Mattone,Verdana,sans-serif!important}
 html,body{color:#111}
 #div{width:4px;background:#111}
 #viewerHeader #title{font-weight:900;letter-spacing:-.03em}
@@ -93,9 +95,8 @@ html,body{color:#111}
 #nlqOut .count b{color:#111}
 #load .f{background:#ff5a3c}
 .tg:focus-visible,select:focus-visible,button:focus-visible,.embedded-demo #ctl .tg:focus-visible,.embedded-demo #mobileViews button:focus-visible{outline:4px solid #2f6bff;outline-offset:2px}
-/* Mattone Bold closes the gap under the i dot at 13 and 16 px on 1x screens: keep to 14, 15 and 17. */
-#nlq label{font-size:17px!important}
-#viewerDetails #info,.embedded-demo #viewerDetails #info{font-size:14px}
-#viewerHeader .tg,#mobileViews button,.embedded-demo #ctl .tg{font-size:14px}
+#nlq label{font-size:18px!important}
+#viewerDetails #info,.embedded-demo #viewerDetails #info{font-size:15px}
+#viewerHeader .tg,#mobileViews button,.embedded-demo #ctl .tg{font-size:15px}
 #nlq>div{border-radius:0!important}#nlq a{color:#111}
 .badge{display:inline-block;white-space:nowrap;font-weight:700}
