@@ -58,7 +58,7 @@
 .embedded-demo #viewerHeader #ctl{gap:8px}
 .embedded-demo #ctl .tg,.embedded-demo #mobileViews button{
  display:inline-flex;align-items:center;justify-content:center;min-height:44px;
- padding:10px 14px;font:600 15px/1.25 -apple-system,Segoe UI,Roboto,sans-serif;
+ padding:10px 14px;font:700 14px/1.25 Mattone,Verdana,sans-serif;
  background:#fff;color:#20332d;border:1px solid #82978e;border-radius:7px;opacity:1;
 }
 .embedded-demo #ctl .tg:hover,.embedded-demo #mobileViews button:hover{background:#eef5f1;border-color:#24745f}
@@ -72,3 +72,30 @@
 }
 
 .embedded-demo #viewerUI>nav[aria-label="Guided exploration"]{display:none!important}
+
+/* Site look: one typeface, black rules, square corners. Overrides the inline styles set by the scripts. */
+@font-face{font-family:Mattone;src:url(../../docs/site/fonts/Mattone-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Mattone;src:url(../../docs/site/fonts/Mattone-Bold.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Mattone;src:url(../../docs/site/fonts/Mattone-Black.woff2) format("woff2");font-weight:900;font-display:swap}
+body,body *{font-family:Mattone,Verdana,sans-serif!important}
+html,body{color:#111}
+#div{width:4px;background:#111}
+#viewerHeader #title{font-weight:900;letter-spacing:-.03em}
+.tg,#nlq select,#nlq button,#mobileViews button,.embedded-demo #ctl .tg,.embedded-demo #mobileViews button{border:3px solid #111!important;border-radius:0!important;background:#fff;color:#111;font-weight:700}
+.tg{font-size:14px}.tg.off{opacity:1;color:#555;border-color:#999!important}
+.tg:hover,#nlq button:hover,#mobileViews button:hover,.embedded-demo #ctl .tg:hover,.embedded-demo #mobileViews button:hover{background:#ffd400;color:#111;border-color:#111!important}
+.tg.rain.on,.embedded-demo #ctl #tRain.on,.embedded-demo #mobileViews button[aria-pressed="true"],#mobileViews button[aria-pressed="true"],#nlq #nlqGo{background:#111;color:#fff;border-color:#111}
+#viewerDetails #leg,#viewerDetails #themeLeg,#viewerDetails #info,#viewerNotices #banner,#viewerNotices #modeInfo,#nlqOut,#nlqHelp,.embedded-demo #viewerHeader{border:3px solid #111;border-radius:0;box-shadow:none;color:#111}
+#viewerDetails #info h2{color:#111;font-weight:900;letter-spacing:-.02em;line-height:1.1}
+#viewerDetails #info .s,#viewerDetails #info .kv span,#viewerDetails #info .src,#themeLeg .legend-note{color:#444}
+#viewerNotices #modeInfo{background:#ffd400}#viewerNotices #banner{background:#dbe5ff}
+.part,.badge,.nlqExample,.nlqChip,.nlqUnfilter,.nlqList{border-radius:0}.part{border-color:#111;background:#fff}.part.hit{border-color:#111;background:#ffd400}
+#nlqOut .count b{color:#111}
+#load .f{background:#ff5a3c}
+.tg:focus-visible,select:focus-visible,button:focus-visible,.embedded-demo #ctl .tg:focus-visible,.embedded-demo #mobileViews button:focus-visible{outline:4px solid #2f6bff;outline-offset:2px}
+/* Mattone Bold closes the gap under the i dot at 13 and 16 px on 1x screens: keep to 14, 15 and 17. */
+#nlq label{font-size:17px!important}
+#viewerDetails #info,.embedded-demo #viewerDetails #info{font-size:14px}
+#viewerHeader .tg,#mobileViews button,.embedded-demo #ctl .tg{font-size:14px}
+#nlq>div{border-radius:0!important}#nlq a{color:#111}
+.badge{display:inline-block;white-space:nowrap;font-weight:700}

@@ -648,7 +648,7 @@ function drawGraph(){g2.clearRect(0,0,gc.width,gc.height);const si=selIdx();expa
    drawShape(g2,n[2],sx,sy,r,hit?'#146666':col,hit);g2.shadowBlur=0;
    expandHits.push({x:sx,y:sy,idx});});
  }
- if(si>=0){const [x,y]=P(N[si]);g2.fillStyle='#1b242c';g2.font='600 12px sans-serif';g2.textAlign='center';g2.fillText('OSM '+N[si][4],x,y-14);}
+ if(si>=0){const [x,y]=P(N[si]);g2.fillStyle='#1b242c';g2.font='700 12px Mattone,sans-serif';g2.textAlign='center';g2.fillText('OSM '+N[si][4],x,y-14);}
  // NL-query result mode: auto-expand every matched building just enough to
  // show ITS matched surfaces (not its full surface set) - the building
  // stays a plain marker, these fanned-out shapes are the real answer

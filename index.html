@@ -3,55 +3,78 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="TraceMat connects urban 3D surfaces to geographic entities, material properties and the evidence behind each link. Explore the interactive research demo.">
-<meta name="theme-color" content="#fafbf9">
-<title>TraceMat — Traceable Material-Aware Urban Knowledge</title>
-<style>
-:root{color-scheme:light;--ink:#202c29;--muted:#66716c;--accent:#24745f;--line:#dfe5df;--paper:#fafbf9}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:inherit;text-underline-offset:4px}button{font:inherit}a:focus-visible,button:focus-visible{outline:3px solid #24745f;outline-offset:5px}nav{max-width:1120px;margin:auto;padding:23px 28px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{font-weight:700;text-decoration:none;letter-spacing:-.03em}.nav-links{display:flex;gap:24px;font-size:13px;color:var(--muted)}.nav-links a{text-decoration:none}.nav-links a:hover{color:var(--accent)}
-main{max-width:1120px;margin:auto;padding:0 28px}.hero{text-align:center;padding:68px 0 44px}.eyebrow{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin:0 0 16px}h1{font-size:clamp(56px,8vw,86px);font-weight:650;letter-spacing:-.065em;line-height:1.05;margin:0 0 20px}h1 span{color:var(--accent)}.subtitle{max-width:750px;margin:0 auto;font-size:clamp(22px,3vw,30px);font-weight:450;line-height:1.35;letter-spacing:-.025em}.intro{max-width:610px;margin:22px auto 0;color:var(--muted);font-size:16px;line-height:1.7}.actions{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-top:25px}.button{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:9px 19px;border:1px solid var(--line);border-radius:30px;text-decoration:none;background:white;font-size:14px;font-weight:500;cursor:pointer;color:var(--ink)}.primary{background:var(--accent);border-color:var(--accent);color:white}.button:hover{filter:brightness(.95)}
-.demo{margin:12px 0 0}.demo-heading{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:14px}h2{font-size:20px;letter-spacing:-.025em;font-weight:600;margin:0}.demo-heading a{font-size:13px;color:var(--muted)}.demo-stage{height:500px;position:relative;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#eef1f4}.demo-stage img{display:block;width:100%;height:100%;object-fit:cover}.preview-overlay{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:linear-gradient(180deg,transparent 30%,#edf1f437)}.launch{box-shadow:0 5px 24px #152e2726;padding:13px 23px;font-size:15px}.demo-stage iframe{display:block;width:100%;height:100%;border:0}.demo-stage .loading-note{position:absolute;inset:0;display:grid;place-items:center;color:var(--muted);pointer-events:none}.caption{display:flex;justify-content:space-between;gap:24px;margin:11px 2px 0;color:var(--muted);font-size:12px;line-height:1.6}.caption span:last-child{text-align:right}
-.about{max-width:750px;margin:62px auto 56px}.about h2{margin-bottom:13px}.about p{color:var(--muted);margin:0;font-size:16px}.method{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin-top:23px;font-size:13px;color:var(--accent)}.method span:nth-child(even){color:#a0aaa3}
-footer{max-width:1064px;margin:auto;padding:23px 0 30px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:20px;font-size:12px;color:var(--muted)}footer div{display:flex;gap:22px}footer a{text-decoration:none}
-@media(max-width:680px){nav{padding:18px 20px}.nav-links{gap:18px}main{padding:0 18px}.hero{padding:44px 0 30px}.subtitle{font-size:23px}.intro{font-size:15px}.demo-heading{align-items:center}h2{font-size:18px}.demo-stage{height:470px}.caption{display:block}.caption span{display:block}.caption span:last-child{text-align:left;margin-top:4px}.about{margin:40px auto}.method{gap:8px;font-size:12px}footer{margin:0 18px;flex-direction:column;gap:8px}.demo-heading a{font-size:12px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
+<title>TraceMat: material-grounded urban knowledge</title>
+<meta name="description" content="TraceMat connects urban 3D surfaces to geographic entities, material properties and the evidence behind each link. Interactive demo of the Maradona stadium district, Naples.">
+<meta name="theme-color" content="#ffd400">
+<link rel="canonical" href="https://dera8.github.io/TraceMat/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dera8.github.io/TraceMat/">
+<meta property="og:title" content="TraceMat: material-grounded urban knowledge">
+<meta property="og:description" content="Click a surface of a 3D city and follow the evidence for its material.">
+<meta property="og:image" content="https://dera8.github.io/TraceMat/docs/site/social.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="docs/site/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="docs/site/site.css">
 </head>
 <body>
-<nav aria-label="Main navigation"><a class="brand" href="./">TraceMat</a><div class="nav-links"><a href="#demo">Demo</a><a href="https://github.com/dera8/TraceMat">Code ↗</a></div></nav>
-<main>
+<a class="skip" href="#demo">Skip to the demo</a>
 <header class="hero">
-<p class="eyebrow">Urban digital twins · Research demo</p>
-<h1>Trace<span>Mat</span></h1>
-<p class="subtitle">Traceable Material-Aware Urban Knowledge<br>for Network Intelligence</p>
-<p class="intro">From a surface to its material, its geographic identity, and the evidence behind the connection.</p>
-<div class="actions"><a class="button primary" href="#demo">Explore the demo <span aria-hidden="true">↓</span></a><a class="button" href="https://github.com/dera8/TraceMat">Code & data <span aria-hidden="true">↗</span></a></div>
+  <div class="strip"><a href="https://dera8.github.io/">Debora Russo</a><nav aria-label="Main"><a href="#demo">Demo</a><a href="#results">Results</a><a href="#cite">Cite</a><a href="https://github.com/dera8/TraceMat">Code</a></nav></div>
+  <div class="txt">
+    <h1 aria-label="TraceMat"><span>Trace</span><span>Mat</span></h1>
+    <div><p>A 3D city model says this wall is brick. TraceMat shows what that claim rests on: the map entity, the mesh and the rule behind the label.</p>
+    <div class="go"><a class="btn" href="#demo">Go to the demo</a><a href="https://github.com/dera8/TraceMat">Code and data</a></div></div>
+  </div>
+  <div class="art"><img src="docs/site/stadium.svg" width="1060" height="930" alt="Doodle: threads tie the walls and roofs around a stadium to a graph of material samples"></div>
 </header>
-<section class="demo" id="demo" aria-labelledby="demo-title">
-<div class="demo-heading"><h2 id="demo-title">Explore the urban scene</h2><a href="viewer/">Open full viewer ↗</a></div>
-<div class="demo-stage" id="demoStage">
-<img src="viewer/assets/demo-preview.jpg" width="1200" height="600" alt="The Maradona urban scene alongside its linked geographic knowledge graph.">
-<div class="preview-overlay"><button class="button primary launch" id="launchDemo" type="button"><span aria-hidden="true">▷</span> Start interactive demo</button></div>
-</div>
-<p class="caption"><span>Rotate the scene. Select a surface. Follow its connection to the graph.</span><span>Maradona scene · Reduced-resolution textures · No installation</span></p>
-<noscript><p><a href="viewer/">Open the viewer</a>. JavaScript and WebGL are needed for the interactive scene.</p></noscript>
+<main>
+<section id="demo" aria-labelledby="demo-title">
+  <h2 id="demo-title">Pick a surface</h2>
+  <p class="lead">This is the district around the Maradona stadium in Naples. Rotate it, click a wall or a roof, and its record opens in the graph beside it.</p>
+  <div class="demo-stage" id="demoStage">
+    <img src="viewer/assets/demo-preview.jpg" width="1200" height="555" alt="The Maradona scene in 3D on the left, its knowledge graph on the right">
+    <div class="preview-overlay"><button class="btn launch" id="launchDemo" type="button">Start interactive demo</button></div>
+  </div>
+  <p class="under"><span>11 MB, reduced textures. Runs in the browser, needs WebGL.</span><a href="viewer/">Open full viewer, with queries and physical layers</a></p>
+  <noscript><p><a href="viewer/">Open the viewer</a>. JavaScript and WebGL are needed for the interactive scene.</p></noscript>
 </section>
-<section class="about" aria-labelledby="about-title">
-<h2 id="about-title">What connects a city to its materials?</h2>
-<p>TraceMat links addressable 3D surfaces to geographic entities and keeps the evidence for each assignment. Material classes connect to separate radio and LiDAR property layers. Select a surface to inspect that connection; open the full viewer to explore queries and physical layers.</p>
-<div class="method" aria-label="Method: 3D surface, grounded graph, material properties"><span>3D surface</span><span aria-hidden="true">→</span><span>Grounded graph</span><span aria-hidden="true">→</span><span>Material properties</span></div>
+
+<section id="how" class="two" aria-labelledby="how-title">
+  <h2 id="how-title">One surface, one trail</h2>
+  <div>
+    <p>TraceMat links addressable 3D surfaces to OpenStreetMap entities and records how each link was made. The material class then points to two separate property layers: radio parameters, mostly from ITU-R P.2040, and LiDAR reflectance at 903 nm.</p>
+    <p style="margin-top:1em">When the evidence runs out, the surface stays unresolved. The Maradona scene has six of those, and the first guided button in the full viewer takes you to them.</p>
+  </div>
+</section>
+
+<section id="results" aria-labelledby="results-title">
+  <h2 id="results-title">What we checked</h2>
+  <p class="lead">Three scenes: Maradona in Naples, Canary Wharf in London, Siemensstadt in Berlin. Coverage and precision answer different questions, so they are reported apart.</p>
+  <ul class="num">
+    <li><b>94.9%</b><div><h3>Coverage</h3><p>3,717 of 3,918 in-scope surfaces have a grounded material.</p></div></li>
+    <li><b>94.7%</b><div><h3>Precision in a manual audit</h3><p>126 of 133 settled cases were right (95% interval: 89.5 to 97.4%). Another 17 of the 150 sampled cases were too uncertain to call and are left out.</p></div></li>
+  </ul>
+  <div class="table-scroll" style="margin-top:44px"><table>
+    <caption>Audit by scene</caption>
+    <thead><tr><th scope="col">Scene</th><th scope="col" class="n">Settled</th><th scope="col" class="n">Correct</th><th scope="col" class="n">Precision</th></tr></thead>
+    <tbody><tr><td>Maradona, Naples</td><td class="n">40</td><td class="n">40</td><td class="n">100%</td></tr><tr><td>Siemensstadt, Berlin</td><td class="n">39</td><td class="n">37</td><td class="n">94.9%</td></tr><tr><td>Canary Wharf, London</td><td class="n">54</td><td class="n">49</td><td class="n">90.7%</td></tr></tbody>
+  </table></div>
+  <p class="go" style="margin-top:24px"><a href="https://github.com/dera8/TraceMat/blob/main/audit/LABELLING_PROTOCOL.md">Audit protocol</a><a href="https://github.com/dera8/TraceMat/blob/main/results/grounding_audit_metrics.json">All audit numbers</a><a href="https://github.com/dera8/TraceMat/blob/main/docs/query_schema.md">Query schema</a><a href="https://github.com/dera8/TraceMat/tree/main/data/graphs">The three graphs</a></p>
+</section>
+
+<section id="cite" aria-labelledby="cite-title">
+  <h2 id="cite-title">Cite</h2>
+  <p class="lead"><b>Beyond Coverage: Auditable Material-Grounded Urban Knowledge for Network Intelligence.</b><br>Debora Russo, Domenico Amalfitano, Nicola Mazzocca, Valeria Vittorini. University of Naples Federico II.<br>AI4DEMONS'26, workshop at CIKM 2026, Rome.</p>
+<pre id="bibtex">@inproceedings{russo2026beyond,
+  title={Beyond Coverage: Auditable Material-Grounded Urban Knowledge for Network Intelligence},
+  author={Russo, Debora and Amalfitano, Domenico and Mazzocca, Nicola and Vittorini, Valeria},
+  booktitle={AI4DEMONS Workshop at CIKM 2026},
+  year={2026}
+}</pre>
+  <button class="btn" type="button" id="copy">Copy BibTeX</button>
 </section>
 </main>
-<footer><span>TraceMat · Interactive research demo</span><div><a href="https://github.com/dera8/TraceMat#readme">Documentation</a><a href="https://github.com/dera8/TraceMat/tree/main/data">Data</a></div></footer>
-<script>
-document.getElementById('launchDemo').addEventListener('click',function(){
- const stage=document.getElementById('demoStage');
- const frame=document.createElement('iframe');
- frame.title='TraceMat interactive urban scene and knowledge graph';
- frame.src='viewer/?embed=1';
- stage.replaceChildren(frame);
- frame.addEventListener('load',()=>frame.focus(),{once:true});
-});
-</script>
+<footer><p><b>TraceMat</b><br>by <a href="https://dera8.github.io/">Debora Russo</a></p><p><a href="https://dera8.github.io/UR-MAT/">UR-MAT, the dataset behind the scenes</a><br><a href="https://github.com/dera8/TraceMat#readme">Documentation</a><br>Visits counted by <a href="https://flagcounter.com/">Flag Counter</a>, which receives your IP address.</p><div id="counter" data-counter="s05/IvyS"></div></footer>
+<script src="docs/site/site.js" defer></script>
 </body>
 </html>
