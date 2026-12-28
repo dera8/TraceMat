@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>TraceMat: material-grounded urban knowledge</title>
 <meta name="description" content="TraceMat connects urban 3D surfaces to geographic entities, material properties and the evidence behind each link. Interactive demo of the Maradona stadium district, Naples.">
-<meta name="theme-color" content="#ffd400">
+<meta name="theme-color" content="#ffe98a">
 <link rel="canonical" href="https://dera8.github.io/TraceMat/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://dera8.github.io/TraceMat/">
@@ -14,23 +14,26 @@
 <meta property="og:image" content="https://dera8.github.io/TraceMat/docs/site/social.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="docs/site/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="docs/site/site.css?v=0a884273">
+<link rel="stylesheet" href="docs/site/site.css?v=686a9ca4">
 </head>
 <body>
 <a class="skip" href="#demo">Skip to the demo</a>
 <header class="hero">
   <div class="strip"><a href="https://dera8.github.io/">Debora Russo</a><nav aria-label="Main"><a href="#demo">Demo</a><a href="#results">Results</a><a href="#cite">Cite</a><a href="https://github.com/dera8/TraceMat">Code</a></nav></div>
-  <div class="txt">
-    <h1 aria-label="TraceMat"><span>Trace</span><span>Mat</span></h1>
-    <div><p>A 3D city model says this wall is brick. TraceMat shows what that claim rests on: the map entity, the mesh and the rule behind the label.</p>
-    <div class="go"><a class="btn" href="#demo">Go to the demo</a><a href="https://github.com/dera8/TraceMat">Code and data</a></div></div>
+  <div class="top">
+    <div>
+      <h1>TraceMat</h1>
+      <p class="say">The evidence behind each material in a 3D city.</p>
+      <p class="by"><span>Debora Russo</span>, <span>Domenico Amalfitano</span>, <span>Nicola Mazzocca</span>, <span>Valeria Vittorini</span><br>AI4DEMONS'26, workshop at CIKM 2026</p>
+      <p class="go"><a class="btn" href="#demo">Go to the demo</a><a href="https://github.com/dera8/TraceMat">Code and data</a></p>
+    </div>
+    <div class="scene"><img src="docs/site/stadium.svg" width="1060" height="930" alt="Doodle: threads tie the walls and roofs around a stadium to a graph of material samples"></div>
   </div>
-  <div class="art"><img src="docs/site/stadium.svg" width="1060" height="930" alt="Doodle: threads tie the walls and roofs around a stadium to a graph of material samples"></div>
 </header>
 <main>
 <section id="demo" aria-labelledby="demo-title">
   <h2 id="demo-title">Pick a surface</h2>
-  <p class="lead">This is the district around the Maradona stadium in Naples. Rotate it, click a wall or a roof, and its record opens in the graph beside it.</p>
+  <p class="lead">A 3D city model says this wall is brick. TraceMat shows what that claim rests on: the map entity, the mesh and the rule behind the label. This is the district around the Maradona stadium in Naples. Rotate it, click a wall or a roof, and its record opens in the graph beside it.</p>
   <div class="demo-stage" id="demoStage">
     <img src="viewer/assets/demo-preview.jpg" width="1200" height="555" alt="The Maradona scene in 3D on the left, its knowledge graph on the right">
     <div class="preview-overlay"><button class="btn launch" id="launchDemo" type="button">Start interactive demo</button></div>
